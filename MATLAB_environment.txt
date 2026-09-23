@@ -1,0 +1,12 @@
+MATLAB release: R2023b
+Operating system: Windows 11, 64-bit
+
+Required for the full experiment scripts:
+- Parallel Computing Toolbox
+
+Required only for the F-MMSR benchmark in CAPA_F_MMSR2.m and Fig3.m:
+- CVX for MATLAB
+
+Random-number policy:
+- No fixed random seed is imposed.
+- Independent Monte Carlo runs are expected to differ slightly while preserving the reported trends.

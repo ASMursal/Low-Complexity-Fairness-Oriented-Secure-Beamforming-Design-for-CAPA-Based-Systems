@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying paper."
+title: "MATLAB code for Low-Complexity Fairness-Oriented Secure Beamforming Design for CAPA-Based Systems"
+type: software
+authors:
+  - given-names: Ali
+    family-names: Mursal
+  - given-names: Ali A.
+    family-names: Nasir
+  - given-names: Samir
+    family-names: Al-Ghadhban
+  - given-names: Saad
+    family-names: Al-Ahmadi
+  - given-names: Suhaib M.
+    family-names: Al-Basit
+  - given-names: Abdullah
+    family-names: Algarni
+preferred-citation:
+  type: article
+  title: "Low-Complexity Fairness-Oriented Secure Beamforming Design for CAPA-Based Systems"
+  authors:
+    - given-names: Ali
+      family-names: Mursal
+    - given-names: Ali A.
+      family-names: Nasir
+    - given-names: Samir
+      family-names: Al-Ghadhban
+    - given-names: Saad
+      family-names: Al-Ahmadi
+    - given-names: Suhaib M.
+      family-names: Al-Basit
+    - given-names: Abdullah
+      family-names: Algarni
+  journal: IEEE Wireless Communications Letters
+  year: 2026
+  volume: 15
+  start: 3851
+  end: 3855
+  doi: 10.1109/LWC.2026.3707689
+
